@@ -1,0 +1,302 @@
+body{
+    background:#f6f7f9;
+    font-family:Segoe UI, sans-serif;
+
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+#main_header{
+    background-size: 100% 100%;
+    background-position: center;
+    height: 100px;
+    padding-top: 25px;
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-top: 20px;
+    border-radius: 30px;
+
+}
+
+/* HERO */
+.hero{
+    position:relative;
+    border-radius:24px;
+    overflow:hidden;
+}
+.hero img{
+    width:100%;
+    height:520px;
+    object-fit:cover;
+}
+
+/* VR BUTTON */
+.vr-wrapper{
+    position:relative;
+    width:220px;
+    
+}
+
+/* 3 ta xira qora kontur */
+.vr-outline{
+    border:2px solid rgba(0,0,0,0.1);
+    border-radius: 50px;
+    padding:5px;
+}
+
+
+/* tugma */
+.vr-btn{
+    width: 177px;
+    height:40px;
+    background:#fda840; /* oltin rang */
+    color:#fff;
+    border:none;
+    border-radius:30px;
+    font-size:14px;
+    font-weight:500;
+    cursor:pointer;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+/* CARD */
+.card-box{
+    background:white;
+    border-radius:20px;
+    padding:30px;
+    margin-top:40px;
+}
+
+/* VIDEO */
+.video-card{
+    position:relative;
+    border-radius:20px;
+    overflow:hidden;
+    height:260px;
+}
+.video-card img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+.video-blur{
+    position:absolute;
+    bottom:0;
+    width:100%;
+    height:30%;
+    backdrop-filter:blur(5px);
+    background:linear-gradient(to top, rgba(0,0,0,.7), transparent);
+    color:white;
+    padding:15px;
+}
+.play{
+    width:42px;
+    height:42px;
+    background:white;
+    color:black;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:bold;
+}
+
+/* MAP */
+.map{
+    border-radius:20px;
+    overflow:hidden;
+    height:320px;
+}
+iframe{
+    width:100%;
+    height:100%;
+    border:0;
+}
+
+
+/* section */
+
+
+.main-title {
+    font-size: 36px;
+    font-weight: 600;
+    line-height: 1.25;
+}
+
+/* SUBSCRIBE BOX (NESTED BUTTON) */
+.subscribe-box {
+    display: flex;
+    align-items: center;
+    background: #f3f4f6;
+    border-radius: 999px;
+    padding: 6px;
+}
+
+.subscribe-box input {
+    border: none;
+    background: transparent;
+    padding: 14px 18px;
+    flex: 1;
+    outline: none;
+    font-size: 15px;
+}
+
+.subscribe-box button {
+    border: none;
+    background: #3b82f6;
+    color: #fff;
+    padding: 12px 22px;
+    border-radius: 999px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* GALLERY */
+.gallery-card {
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+  /* footer */
+.footer {
+  background: #fff;
+  padding: 50px 0;
+  position: relative;
+  border-top: 1px solid #eee;
+  font-family: Arial, sans-serif;
+}
+
+/* LOGO */
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-brand img {
+  width: 42px;
+}
+
+.brand-text span {
+  display: block;
+  font-weight: 600;
+  color: #d6a23a;
+  line-height: 1.1;
+}
+
+/* TEXT */
+.copyright {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #9a9a9a;
+}
+
+/* LINKLAR */
+.footer-links,
+.footer-social {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li,
+.footer-social li {
+  margin-bottom: 10px;
+}
+
+.footer a {
+  text-decoration: none;
+  color: #7a7a7a;   /* ❗ KO‘K EMAS */
+  font-size: 15px;
+}
+
+.footer a:hover {
+  color: #d6a23a;
+}
+
+/* SCROLL TOP */
+.scroll-top {
+
+
+  position: absolute;
+  right: 30px;
+  top: 30px;
+  width: 50px;
+  height: 50px;
+  background: #5f7fa3;
+  color: #fff;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 44px;
+  font-size: 20px;
+  cursor: pointer;
+  margin-top: 20px;
+  margin-right: 100px;
+}
+
+.scroll-top:hover {
+  background: #4c6b8c;
+  
+}
+.text-decaration-none{
+  text-decoration: none;
+}
+.textcha{
+  text-decoration: none;
+}
+
+
+
+
+.swiper-button-next,
+.swiper-button-prev,
+.carousel-control-prev,
+.carousel-control-next {
+  display: none !important;
+}
+
+
+
+
+
+
+
+
+
+
+.vr-btn {
+ 
+  font-size: 28px;
+  font-weight: bold;
+  color: white;
+  background: #dcaa69;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 0 0 rgba(210, 161, 95, 0.7);
+  animation: glow 1.8s infinite;
+}
+
+
+@keyframes glow {
+  0% {
+    box-shadow: 0 0 5px rgba(210, 161, 95, 0.6),
+                0 0 10px rgba(210, 161, 95, 0.6);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(210, 161, 95, 0.9),
+                0 0 40px rgba(210, 161, 95, 0.8);
+  }
+  100% {
+    box-shadow: 0 0 5px rgba(210, 161, 95, 0.6),
+                0 0 10px rgba(210, 161, 95, 0.6);
+  }
+}

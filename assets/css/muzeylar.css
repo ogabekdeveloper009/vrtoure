@@ -1,0 +1,280 @@
+body {
+  background: #f6f7f8;
+  font-family: Inter, Arial, sans-serif;
+}
+
+    
+/* #main_header{
+  background-color: #FAF7F2;
+  height: 270px;
+  border-radius: 30px;
+  padding-left: 40px;
+  padding-right: 40px;
+} */
+
+
+  
+
+
+#main_header{
+    height: 270px;
+    background-color: #FAF7F2;
+    background-size: 100% 100%;
+    background-position: center;
+    padding-left: 100px;
+    padding-right: 100px;
+    padding-top: 20px;
+    border-radius: 30px;
+}
+
+
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+/* HEADER */
+.page-header {
+  padding: 40px 40px 20px;
+  
+}
+
+.page-header h1 {
+  font-size: 32px;
+  font-weight: 600;
+}
+
+/* FILTER */
+.filter-box {
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.filter-section {
+  margin-bottom: 20px;
+}
+
+.filter-section h6 {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.filter-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.filter-section li {
+  font-size: 14px;
+  color: #555;
+  padding: 6px 0;
+  cursor: pointer;
+}
+
+.filter-section li:hover {
+  color: #000;
+}
+
+/* CARD */
+.museum-card {
+  position: relative;
+  height: 260px;
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.museum-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* BLUR / GRADIENT */
+.card-info {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  padding: 18px;
+  background: linear-gradient(
+    to top,
+    rgba(0,0,0,0.75),
+    rgba(0,0,0,0)
+  );
+  color: #fff;
+}
+
+.card-info h5 {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.card-info span {
+  font-size: 13px;
+  opacity: 0.85;
+}
+
+
+/* section */
+.main-title {
+    font-size: 36px;
+    font-weight: 600;
+    line-height: 1.25;
+}
+
+/* SUBSCRIBE BOX (NESTED BUTTON) */
+.subscribe-box {
+    display: flex;
+    align-items: center;
+    background: #f3f4f6;
+    border-radius: 999px;
+    padding: 6px;
+}
+
+.subscribe-box input {
+    border: none;
+    background: transparent;
+    padding: 14px 18px;
+    flex: 1;
+    outline: none;
+    font-size: 15px;
+}
+
+.subscribe-box button {
+    border: none;
+    background: #3b82f6;
+    color: #fff;
+    padding: 12px 22px;
+    border-radius: 999px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* GALLERY */
+.gallery-card {
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.gallery-card img {
+    width: 0;
+    height: 180px;
+    object-fit: cover;
+}
+
+/* FOOTER */
+.footer {
+  background: #fff;
+  padding: 50px 0;
+  position: relative;
+  border-top: 1px solid #eee;
+  font-family: Arial, sans-serif;
+}
+
+/* LOGO */
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-brand img {
+  width: 42px;
+}
+
+.brand-text span {
+  display: block;
+  font-weight: 600;
+  color: #d6a23a;
+  line-height: 1.1;
+}
+
+/* TEXT */
+.copyright {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #9a9a9a;
+}
+
+/* LINKLAR */
+.footer-links,
+.footer-social {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li,
+.footer-social li {
+  margin-bottom: 10px;
+}
+
+.footer a {
+  text-decoration: none;
+  color: #7a7a7a;   /* ❗ KO‘K EMAS */
+  font-size: 15px;
+}
+
+.footer a:hover {
+  color: #d6a23a;
+}
+
+/* SCROLL TOP */
+.scroll-top {
+  /* position: absolute;
+  right: 30px;
+  top: 30px;
+  width: 50px;
+  height: 50px;
+  background: #5f7fa3;
+  color: #fff;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 44px;
+  font-size: 20px;
+  cursor: pointer;
+  margin-top: 80px; */
+
+
+
+
+
+
+  position: absolute;
+  right: 30px;
+  top: 30px;
+  width: 50px;
+  height: 50px;
+  background: #5f7fa3;
+  color: #fff;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 44px;
+  font-size: 20px;
+  cursor: pointer;
+  margin-top: 20px;
+  margin-right: 100px;
+}
+
+.scroll-top:hover {
+  background: #4c6b8c;
+  
+}
+
+
+.swiper-button-next,
+.swiper-button-prev,
+.carousel-control-prev,
+.carousel-control-next {
+  display: none !important;
+}
+
+/* 3ta nuqtani yoqotish uchun */
+
+.carousel-indicators {
+  display: none !important;
+}

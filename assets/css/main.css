@@ -1,0 +1,656 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    background-image:  url('../image/header.png');
+    height: 700px;
+    border-radius: 20px;
+    
+}
+
+#main_header{
+   background-image:  url('../image/header.png');
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    background-position: center;
+   
+    padding-left: 100px;
+    padding-right: 100px;
+    padding-top: 20px;
+}
+body {
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+  
+}
+
+
+
+
+.filt_father{
+    display: flex;
+    justify-content: center;
+}
+.filt{
+    display: flex;
+    align-items: center;
+    background: white;
+    border-radius: 8px;
+    margin-top: 30px;
+}
+.filt_select{
+    width: 300px;
+    padding-left: 80px;
+    padding-right: 20px;
+}
+.filt_select select{
+    width: 100%;
+    outline: none;
+    border: 0;
+    background: none;
+}
+.filt_input{
+    width: 300px;
+    border-left: 1px solid #8d99af;
+    border-right: 1px solid #8d99af;
+    padding-right: 20px;
+    padding-left: 20px;
+    height: 40px;
+}
+.filt_input input{
+    border: 0;
+    outline: none;
+    background: none;
+    height: 100%;
+}
+.header_button{
+    width: 200px;
+    height: 70px;
+    outline: none;
+    border: 0;
+    border-bottom-right-radius: 40px;
+    border-top-right-radius: 40px;
+    color: white;
+}
+.main_filt_category{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.header_div{
+    border: 0.1px solid black;
+    padding: 10px;
+    width: 800px;
+    height: 80px;
+    border-radius: 40px;
+    margin-left: 250px;
+    position: absolute;
+    margin-top: 370px;
+     display: flex;
+     align-items: center;
+     background-color: white;
+
+}
+.select_1{
+    outline: none;
+    border: 0px;
+    width: 200px;
+  height: 45px;
+    padding-left: 10px;
+    padding-right: 10px;
+   
+}
+.select_2{
+    outline: none;
+    border: 0px;
+    width: 200px;
+    margin-left: 15px;
+    font-size: 16px;
+   height: 45px;
+   border-left: 0.1px solid black;
+
+   padding-left: 10px;
+
+
+ 
+}
+.select_3{
+    outline: none;
+    border: 0px;
+    width: 200px;
+  height: 45px;
+  margin-left: 15px;
+  padding-left: 10px;
+
+   border-left: 0.1px solid black;
+ 
+}
+.header_button{
+    width: 200px;
+    margin-left: 25px;
+    height: 50px;
+    outline: none;
+    border-radius: 30px;
+    color: white;
+    background-color:  #6E88B7;
+    
+}
+
+
+
+
+
+
+/* start section */
+
+.section_one{
+    margin-left: 170px;
+    margin-top: 50px;
+}
+
+
+.cards {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+}
+
+.card {
+  min-width: 260px;
+  height: 380px;
+  border-radius: 22px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.overlay {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 20px;
+  color: white;
+  border-radius: 0 0 22px 22px;
+  background: linear-gradient(
+    to top,
+    rgba(0,0,0,0.65),
+    rgba(0,0,0,0)
+  );
+}
+
+.overlay h3 {
+  font-size: 18px;
+  margin-bottom: 4px;
+}
+
+.overlay p {
+  font-size: 14px;
+  opacity: 0.85;
+}
+
+.dots {
+  margin-top: 12px;
+  display: flex;
+  gap: 6px;
+}
+
+.dots span {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.5);
+}
+
+.dots .active {
+  background: white;
+}
+
+
+/* section-2 start  */
+
+
+.section_1{
+  margin-top: 50px;
+}
+
+
+.section_div{
+  margin-left: 80px;
+  position: absolute;
+}
+.section_div_2{
+  position: relative;
+  padding-top: 150px;
+  padding-right: 300px;
+  margin-left: 800px;
+}
+
+
+
+
+
+/* section-3 start */
+.section_3{
+  margin-top: 100px;
+}
+        .hero {
+            background: #fbf6ef;
+            border-radius: 32px;
+            padding: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+            max-width: 1400px;
+            margin: auto;
+        }
+
+        .hero-text {
+            max-width: 480px;
+        }
+
+        .hero-text h1 {
+            font-size: 44px;
+            line-height: 1.2;
+            margin: 0 0 20px;
+            color: #1f1f1f;
+        }
+
+        .hero-text p {
+            font-size: 16px;
+            line-height: 1.6;
+            color: #555;
+            margin-bottom: 28px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 26px;
+            background: #d39b53;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 999px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #c18945;
+        }
+
+        .hero-image {
+            position: relative;
+            width: 560px;
+            flex-shrink: 0;
+        }
+
+        .hero-image img {
+            width: 100%;
+            border-radius: 28px;
+            display: block;
+        }
+
+        /* Badge */
+        .badge {
+            position: absolute;
+            bottom: 90px;
+            left: -200px;
+            background: #6f85a6;
+            color: #fff;
+            padding: 18px 24px;
+            border-radius: 18px;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .badge strong {
+            font-size: 28px;
+        }
+
+        .badge span {
+            font-size: 14px;
+            line-height: 1.4;
+            opacity: 0.95;
+        }
+
+        /* Decorative icon */
+        .decor-icon {
+            position: absolute;
+            top: 30%;
+            right: -28px;
+            width: 56px;
+            height: 56px;
+            background: #d39b53;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .decor-icon::before {
+            content: "⬡";
+            color: #fff;
+            font-size: 26px;
+        }
+
+        /* Dotted path */
+        .dotted {
+            position: absolute;
+            right: -60px;
+            bottom: 40px;
+            width: 120px;
+            height: 120px;
+            border-right: 3px dashed #d39b53;
+            border-bottom: 3px dashed #d39b53;
+            border-radius: 0 0 60px 0;
+        }
+
+        @media (max-width: 1024px) {
+            .hero {
+                flex-direction: column;
+            }
+
+            .hero-image {
+                width: 100%;
+            }
+
+            .badge {
+                left: 16px;
+            }
+        }
+
+
+
+
+        /* section-4 start */
+
+
+        .container {
+  max-width: 1200px;
+  margin: 40px auto;
+}
+
+h1 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+/* GRID ANIQLIGI */
+.grid {
+  display: grid;
+  grid-template-columns: 540px 360px 260px;
+  gap: 24px;
+}
+
+/* UMUMIY KARTA */
+.card {
+  background: #fff;
+  border-radius: 16px;
+}
+
+/* KATTA KARTA */
+.big img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+}
+
+.big .content {
+  padding: 18px 20px 22px;
+}
+
+.big h2 {
+  font-size: 20px;
+  line-height: 1.4;
+  margin: 10px 0;
+}
+
+.big p {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* O‘RTA BLOK */
+.middle {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.hash {
+  font-weight: 600;
+  color: #555;
+  font-size: 14px;
+}
+
+.middle p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* O‘NG TOMON */
+.side {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.side-item {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.side-item img {
+  width: 100%;
+  height: 88px;
+  object-fit: cover;
+}
+
+.side-item p {
+  padding: 10px 12px;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+/* SANA */
+.time {
+  font-size: 12px;
+  color: #9a9a9a;
+}
+
+
+
+
+
+/* section-5 start */
+
+
+.main-title {
+    font-size: 36px;
+    font-weight: 600;
+    line-height: 1.25;
+}
+
+/* SUBSCRIBE BOX (NESTED BUTTON) */
+.subscribe-box {
+    display: flex;
+    align-items: center;
+    background: #f3f4f6;
+    border-radius: 999px;
+    padding: 6px;
+}
+
+.subscribe-box input {
+    border: none;
+    background: transparent;
+    padding: 14px 18px;
+    flex: 1;
+    outline: none;
+    font-size: 15px;
+}
+
+.subscribe-box button {
+    border: none;
+    background: #3b82f6;
+    color: #fff;
+    padding: 12px 22px;
+    border-radius: 999px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* GALLERY */
+.gallery-card {
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+/* FOOTER */
+.footer {
+  background: #fff;
+  padding: 50px 0;
+  position: relative;
+  border-top: 1px solid #eee;
+  font-family: Arial, sans-serif;
+}
+
+/* LOGO */
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-brand img {
+  width: 42px;
+}
+
+.brand-text span {
+  display: block;
+  font-weight: 600;
+  color: #d6a23a;
+  line-height: 1.1;
+}
+
+/* TEXT */
+.copyright {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #9a9a9a;
+}
+
+/* LINKLAR */
+.footer-links,
+.footer-social {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li,
+.footer-social li {
+  margin-bottom: 10px;
+}
+
+.footer a {
+  text-decoration: none;
+  color: #7a7a7a;   /* ❗ KO‘K EMAS */
+  font-size: 15px;
+}
+
+.footer a:hover {
+  color: #d6a23a;
+}
+
+/* SCROLL TOP */
+.scroll-top {
+  position: absolute;
+  right: 30px;
+  top: 30px;
+  width: 50px;
+  height: 50px;
+  background: #5f7fa3;
+  color: #fff;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 44px;
+  font-size: 20px;
+  cursor: pointer;
+  margin-top: 60px;
+  margin-right: 130px;
+}
+
+.scroll-top:hover {
+  background: #4c6b8c;
+  
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.card {
+  position: relative;
+  overflow: hidden;
+}
+
+.overlay {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 20%;              /* 🔴 pastki 20% */
+  padding: 20px;
+  color: white;
+  border-radius: 0 0 22px 22px;
+
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.7),
+    rgba(0, 0, 0, 0)
+  );
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+
+
+.swiper-button-next,
+.swiper-button-prev,
+.carousel-control-prev,
+.carousel-control-next {
+  display: none !important;
+}
+
+
+/* 3ta nuqtani yoqotish uchun */
+.carousel-indicators {
+  display: none !important;
+}
